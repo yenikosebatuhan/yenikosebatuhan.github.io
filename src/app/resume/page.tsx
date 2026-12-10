@@ -35,18 +35,18 @@ export default function ResumePage() {
   return (
     <div className="mx-auto max-w-4xl px-6 py-20 md:py-24">
       <div className="mono flex items-center gap-3 text-xs text-muted-foreground">
-        <span className="text-gradient font-semibold">/ résumé</span>
+        <span className="text-gradient font-semibold">/ cv</span>
         <span className="h-px w-8 bg-border" />
       </div>
       <div className="mt-3 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
         <div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-            {tr ? 'Özgeçmiş' : 'Résumé'}
+            {tr ? 'CV' : 'CV'}
           </h1>
           <p className="mt-3 max-w-xl text-muted-foreground">
             {tr
-              ? 'Deneyim, eğitim ve yeteneklerimin tek sayfalık, ATS-uyumlu özeti — rolüne göre iki versiyon.'
-              : 'A one-page, ATS-friendly summary of my experience, education, and skills — in two role-specific versions.'}
+              ? 'İki versiyon: yazılım mühendisliği ve AI / backend.'
+              : 'Two versions: software engineering and AI / backend.'}
           </p>
         </div>
         <div className="flex gap-3">

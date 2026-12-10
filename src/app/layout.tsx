@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Computer Engineering student at Koç University and part-time DevOps R&D engineer at TEB. Java / Spring Boot microservices, FastAPI, applied AI, Unity and Flutter games.",
   openGraph: {
     title: "Hüseyin Batuhan Yeniköse — Backend, DevOps & Applied AI",
-    description: "Portfolio: projects, experience and résumé.",
+    description: "Projects, work experience and CV.",
     url: "https://yenikosebatuhan.github.io/",
     siteName: "Batuhan Yeniköse",
     images: [{ url: "/og.png", width: 1200, height: 630 }],

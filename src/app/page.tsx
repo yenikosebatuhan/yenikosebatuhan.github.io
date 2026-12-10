@@ -170,7 +170,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-5 py-2.5 text-sm font-medium hover:border-foreground/30 transition-colors"
                 >
                   <FileText className="h-4 w-4" />
-                  {tr ? 'CV (PDF)' : 'Résumé (PDF)'}
+                  {tr ? 'CV (PDF)' : 'CV (PDF)'}
                 </a>
                 <div className="flex items-center gap-1.5 ml-1">
                   {[
