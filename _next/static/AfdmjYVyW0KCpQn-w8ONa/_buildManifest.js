@@ -1,15 +1,10 @@
 self.__BUILD_MANIFEST = {
   "/_error": [
-    "./static/chunks/d1f8a3966a5eaabf.js"
+    "./static/chunks/2cc66578da9eda80.js"
   ],
   "__rewrites": {
     "afterFiles": [],
-    "beforeFiles": [
-      {
-        "source": "/huseyinbatuhanyenikose//_next/:path+",
-        "destination": "/huseyinbatuhanyenikose/_next/:path+"
-      }
-    ],
+    "beforeFiles": [],
     "fallback": []
   },
   "sortedPages": [
