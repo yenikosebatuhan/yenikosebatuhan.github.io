@@ -23,7 +23,7 @@ import { ProjectCover } from '@/components/ProjectCover';
 import { asset } from '@/lib/asset';
 
 const TECH = [
-  'Python', 'FastAPI', 'Azure Document Intelligence', 'Redis RQ', 'Java',
+  'Python', 'FastAPI', 'Redis RQ', 'Java',
   'Spring Boot', 'PostgreSQL', 'Docker', 'Kubernetes', 'REST', 'JWT / RBAC',
   'React', 'Next.js', 'TypeScript', 'Flutter', 'Unity', 'C#', 'GitHub Actions', 'Testcontainers',
 ];
@@ -90,8 +90,8 @@ export default function HomePage() {
       icon: BrainCircuit,
       title: tr ? 'Uygulamalı AI' : 'Applied AI',
       desc: tr
-        ? 'Azure Document Intelligence ve kural tabanlı çıkarımla belge işleme hatları; AI’ı gerçek ürünlere bağlayan backend’ler.'
-        : 'Document-processing pipelines with Azure Document Intelligence and rule-based extraction; backends that put AI into real products.',
+        ? 'TEB’de bankacılıkta AIOps araştırması; ileride OCR ve LLM eklenebilecek şekilde tasarlanmış belge işleme backend’i.'
+        : 'AIOps research for banking at TEB; a document-processing backend designed so OCR and an LLM can be plugged in.',
     },
     {
       icon: Server,
@@ -151,8 +151,8 @@ export default function HomePage() {
 
               <p className="mt-6 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed">
                 {tr
-                  ? 'Koç Üniversitesi Bilgisayar Mühendisliği öğrencisiyim ve TEB’de part-time DevOps Ar-Ge mühendisi olarak çalışıyorum. Java / Spring Boot mikroservisleri, FastAPI ile AI destekli bir belge işleme MVP’si ve Unity ile bir bulmaca oyunu geliştirdim, bir Flutter oyunu yayınladım. Öncesinde Siemens ve Tegsoft’ta test mühendisliği yaptım.'
-                  : 'Computer Engineering student at Koç University, working part-time as a DevOps R&D engineer at TEB. I’ve built Java / Spring Boot microservices, an AI-assisted document-processing MVP with FastAPI, a Unity puzzle game, and a Flutter game published on Google Play — after test-engineering roles at Siemens and Tegsoft.'}
+                  ? 'Koç Üniversitesi Bilgisayar Mühendisliği öğrencisiyim ve TEB’de part-time DevOps Ar-Ge mühendisi olarak çalışıyorum. Java / Spring Boot mikroservisleri, FastAPI ile bir gümrük beyannamesi backend demosu ve Unity ile bir bulmaca oyunu geliştirdim, bir Flutter oyunu yayınladım. Öncesinde Siemens ve Tegsoft’ta test mühendisliği yaptım.'
+                  : 'Computer Engineering student at Koç University, working part-time as a DevOps R&D engineer at TEB. I’ve built Java / Spring Boot microservices, a customs-declaration backend demo with FastAPI, a Unity puzzle game, and a Flutter game published on Google Play — after test-engineering roles at Siemens and Tegsoft.'}
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">

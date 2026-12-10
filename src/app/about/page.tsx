@@ -67,7 +67,7 @@ const SKILLS: { title: string; title_tr: string; items: string[] }[] = [
   {
     title: 'AI / Data',
     title_tr: 'AI / Veri',
-    items: ['Azure Document Intelligence', 'Document Extraction', 'Regex / Rule-based Parsing', 'Game AI'],
+    items: ['AIOps (research)', 'Rule-based Extraction', 'Game AI'],
   },
   {
     title: 'Backend',
@@ -77,7 +77,7 @@ const SKILLS: { title: string; title_tr: string; items: string[] }[] = [
   {
     title: 'Infrastructure',
     title_tr: 'Altyapı',
-    items: ['Docker', 'Kubernetes', 'GitHub Actions CI/CD', 'Git', 'AIOps (research)'],
+    items: ['Docker', 'Kubernetes', 'GitHub Actions CI/CD', 'Git'],
   },
   {
     title: 'Web / Mobile / Games',
@@ -148,8 +148,8 @@ export default function AboutPage() {
       <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
         <p>
           {tr
-            ? 'Koç Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim; backend API’ler, uygulamalı AI ve yazılım otomasyonu üzerine çalışıyorum. FastAPI ve Azure Document Intelligence ile AI destekli bir belge işleme MVP’si geliştirdim; Java / Spring Boot mikroservisleri yazdım, Unity ile bir bulmaca oyunu geliştirdim ve bağımsız bir Flutter oyunu yayınladım. Baskı altında doğru çalışan sistemler kurmayı seviyorum — temiz servis sınırları, idempotent operasyonlar ve gerçekten regresyon yakalayan testler.'
-            : 'I’m a Computer Engineering student at Koç University working on backend APIs, applied AI and software automation. I built an AI-assisted document-processing MVP with FastAPI and Azure Document Intelligence, developed Java / Spring Boot microservices, and built a Unity puzzle game, and published an independent Flutter game. I like systems that stay correct under pressure — clean service boundaries, idempotent operations, and tests that actually catch regressions.'}
+            ? 'Koç Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim; backend, DevOps ve yazılım otomasyonu üzerine çalışıyorum. Bir startup için FastAPI ile gümrük beyannamesi backend demosu geliştirdim; Java / Spring Boot mikroservisleri yazdım, Unity ile bir bulmaca oyunu geliştirdim ve bağımsız bir Flutter oyunu yayınladım. Baskı altında doğru çalışan sistemler kurmayı seviyorum — temiz servis sınırları, idempotent operasyonlar ve gerçekten regresyon yakalayan testler.'
+            : 'I’m a Computer Engineering student at Koç University working on backends, DevOps and software automation. I built a customs-declaration backend demo with FastAPI for a startup, developed Java / Spring Boot microservices, and built a Unity puzzle game, and published an independent Flutter game. I like systems that stay correct under pressure — clean service boundaries, idempotent operations, and tests that actually catch regressions.'}
         </p>
         <p>
           {tr

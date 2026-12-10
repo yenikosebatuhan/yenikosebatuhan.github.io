@@ -18,16 +18,10 @@ export default function ResumePage() {
   }, [pathname]);
 
   const tr = locale === 'tr';
-  const [version, setVersion] = useState<'se' | 'ai'>('se');
-
-  const versions = {
-    se: { file: '/resume.pdf', label: tr ? 'Yazılım Mühendisliği' : 'Software Engineering' },
-    ai: { file: '/resume-ai-backend.pdf', label: tr ? 'AI & Backend' : 'AI & Backend' },
-  } as const;
-  const pdf = asset(versions[version].file);
+  const pdf = asset('/resume.pdf');
 
   const stats = [
-    { value: '2', label: tr ? 'Sektör Deneyimi' : 'Industry Roles' },
+    { value: '3', label: tr ? 'Sektör Deneyimi' : 'Industry Roles' },
     { value: '10+', label: tr ? 'Proje' : 'Projects' },
     { value: '2', label: tr ? 'Patent' : 'Patents' },
   ];
@@ -45,8 +39,8 @@ export default function ResumePage() {
           </h1>
           <p className="mt-3 max-w-xl text-muted-foreground">
             {tr
-              ? 'İki versiyon: yazılım mühendisliği ve AI / backend.'
-              : 'Two versions: software engineering and AI / backend.'}
+              ? 'Tek sayfa, PDF.'
+              : 'One page, PDF.'}
           </p>
         </div>
         <div className="flex gap-3">
@@ -80,25 +74,8 @@ export default function ResumePage() {
         ))}
       </div>
 
-      {/* Version switch */}
-      <div className="mt-8 inline-flex rounded-full border border-border bg-card p-1">
-        {(Object.keys(versions) as (keyof typeof versions)[]).map((v) => (
-          <button
-            key={v}
-            onClick={() => setVersion(v)}
-            className={`rounded-full px-4 py-1.5 text-sm transition-colors ${
-              version === v
-                ? 'bg-foreground text-background'
-                : 'text-muted-foreground hover:text-foreground'
-            }`}
-          >
-            {versions[v].label}
-          </button>
-        ))}
-      </div>
-
       {/* PDF preview */}
-      <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-card">
+      <div className="mt-8 overflow-hidden rounded-2xl border border-border bg-card">
         <object
           key={pdf}
           data={`${pdf}#view=FitH`}

@@ -58,23 +58,22 @@ export const projects: ProjectItem[] = [
     monogram: 'CS',
   },
   {
-    slug: 'ai-document-processing',
-    title: 'AI Document Processing MVP',
-    title_tr: 'AI Belge İşleme MVP',
+    slug: 'customs-declaration-backend',
+    title: 'Customs Declaration Backend — Startup Demo',
+    title_tr: 'Gümrük Beyannamesi Backend — Startup Demosu',
     period: '2026',
-    domains: ['ai', 'backend'],
-    stack: ['Python', 'FastAPI', 'Azure Document Intelligence', 'Redis RQ', 'PostgreSQL', 'Docker'],
+    domains: ['backend'],
+    stack: ['Python', 'FastAPI', 'PostgreSQL', 'Redis RQ', 'Docker', 'Streamlit'],
     summary:
-      'A document-processing MVP: FastAPI backend, queued background extraction jobs, and Azure Document Intelligence combined with rule-based parsing for structured data.',
+      'A backend demo for a customs-tech startup: document upload, background processing with Redis RQ, field extraction and a regulation search endpoint.',
     summary_tr:
-      'Bir belge işleme MVP’si: FastAPI backend, kuyruklu arka plan çıkarım işleri ve yapılandırılmış veri için kural tabanlı ayrıştırmayla birleştirilen Azure Document Intelligence.',
+      'Bir gümrük teknolojisi startup’ı için backend demosu: belge yükleme, Redis RQ ile arka plan işleme, alan çıkarma ve mevzuat arama endpoint’i.',
     content:
-      'An AI-assisted document-processing MVP built end to end on the backend side. Documents are uploaded through a FastAPI API, handed off to Redis RQ background workers so requests stay fast, and the results are persisted in PostgreSQL.\n\nExtraction combines Azure Document Intelligence with rule-based / regex post-processing, turning OCR and layout output into clean, structured fields. The whole stack — API, workers, Redis and the database — runs in Docker for a reproducible local setup.',
+      'A backend demo prepared for a startup that processes customs declarations. Documents are uploaded through a FastAPI API and processed by Redis RQ workers, so the request returns immediately and the declaration moves through its states (uploaded → processing → done) in the background. Data is stored in PostgreSQL with SQLAlchemy, and the whole stack runs with Docker Compose; a small Streamlit UI drives the demo.\n\nPDF text is read with PyPDF2 and fields are extracted with rules. A regulation search endpoint returns the most relevant rules for a question using keyword scoring. The services are designed so that OCR (Azure Document Intelligence) and an LLM can be plugged in later; the architecture and cost plan for that were written up in a separate report.',
     content_tr:
-      'Backend tarafı uçtan uca geliştirilmiş, AI destekli bir belge işleme MVP’si. Belgeler bir FastAPI API’si üzerinden yüklenir, isteklerin hızlı kalması için Redis RQ arka plan işçilerine devredilir ve sonuçlar PostgreSQL’de saklanır.\n\nÇıkarım, Azure Document Intelligence’ı kural tabanlı / regex son işlemeyle birleştirerek OCR ve yerleşim çıktısını temiz, yapılandırılmış alanlara dönüştürür. API, işçiler, Redis ve veritabanından oluşan tüm yapı, tekrarlanabilir bir yerel kurulum için Docker’da çalışır.',
-    weight: 98,
-    featured: true,
-    monogram: 'AI',
+      'Gümrük beyannamelerini işleyen bir startup için hazırlanmış backend demosu. Belgeler FastAPI API’sinden yüklenir ve Redis RQ işçileri tarafından işlenir; istek hemen döner, beyanname durumları (yüklendi → işleniyor → tamamlandı) arka planda ilerler. Veri SQLAlchemy ile PostgreSQL’de tutulur, tüm sistem Docker Compose ile çalışır; demoyu küçük bir Streamlit arayüzü yönetir.\n\nPDF metni PyPDF2 ile okunur, alanlar kurallarla çıkarılır. Mevzuat arama endpoint’i bir soruya en uygun kuralları anahtar kelime puanlamasıyla döndürür. Servisler, ileride OCR (Azure Document Intelligence) ve bir LLM eklenebilecek şekilde tasarlandı; bunun mimarisi ve maliyet planı ayrı bir raporda yazıldı.',
+    weight: 92,
+    monogram: 'CD',
   },
   {
     slug: 'blast',
@@ -111,6 +110,7 @@ export const projects: ProjectItem[] = [
     content_tr:
       'Bir video üretim ürünü için Otomasyonlar sayfası: bir hattı bir kez kurun (tetikleyici → üretim adımları → hedefler → zamanlama) ve kendi kendine çalışmasını, hata vermesini, atlamasını ve kredi harcamasını izleyin. Gerçekte hiçbir şey üretilmez ya da yayınlanmaz — ama durum, doğrulama, plan limitleri, kredi defteri, yürütme durum makinesi ve çalıştırma geçmişi gerçekten çalışır.\n\nÖne çıkanlar: düz İngilizce açıklamaları yapılandırılmış bir iş akışına çeviren kural tabanlı planlayıcı, "geçen haftayı prova et" kuru çalıştırması, çalıştırmaları küçülten bütçe limitleri, çalışma sırasında temiz iptal, kısmi ücretlendirmeyle gerçekçi hata yönetimi ve Vitest ile birim testleri.',
     weight: 95,
+    featured: true,
     repo: 'https://github.com/yenikosebatuhan/vivideo-automations',
     demo: 'https://vivideo-automations.vercel.app',
     monogram: 'VA',
