@@ -25,17 +25,27 @@ import { asset } from '@/lib/asset';
 const TECH = [
   'Python', 'FastAPI', 'Azure Document Intelligence', 'Redis RQ', 'Java',
   'Spring Boot', 'PostgreSQL', 'Docker', 'Kubernetes', 'REST', 'JWT / RBAC',
-  'React', 'Next.js', 'TypeScript', 'Flutter', 'GitHub Actions', 'Testcontainers',
+  'React', 'Next.js', 'TypeScript', 'Flutter', 'Unity', 'C#', 'GitHub Actions', 'Testcontainers',
 ];
 
 const EXPERIENCE = [
+  {
+    org: 'TEB',
+    initials: 'TE',
+    role: 'Part-Time DevOps R&D Engineer',
+    role_tr: 'Part-Time DevOps Ar-Ge Mühendisi',
+    period: 'Nov 2026 – Present',
+    period_tr: 'Kas 2026 – Devam ediyor',
+    desc: 'Working in the DevOps R&D team; evaluated developer tools for security and performance, and researching AIOps practices in the banking sector.',
+    desc_tr: 'DevOps Ar-Ge ekibinde çalışıyorum; geliştirici araçlarını güvenlik ve performans açısından değerlendirdim, bankacılık sektöründe AIOps uygulamalarını araştırıyorum.',
+  },
   {
     org: 'Siemens',
     initials: 'SI',
     role: 'Part-Time Student Engineer — Test Automation',
     role_tr: 'Part-Time Öğrenci Mühendis — Test Otomasyonu',
-    period: 'Feb 2026 – Sep 2026',
-    period_tr: 'Şub 2026 – Eyl 2026',
+    period: 'Feb 2026 – Oct 2026',
+    period_tr: 'Şub 2026 – Eki 2026',
     desc: 'Automated test development for enterprise software with Java; functional & regression testing, API testing, Git, CI/CD and containerized environments.',
     desc_tr: 'Kurumsal yazılım için Java ile otomatik test geliştirme; fonksiyonel ve regresyon testleri, API testi, Git, CI/CD ve konteyner ortamları.',
   },
@@ -56,8 +66,8 @@ const EXPERIENCE = [
     role_tr: 'KUAV Kaptanı · KUAIRS Başkan Yardımcısı',
     period: '2023 – 2025',
     period_tr: '2023 – 2025',
-    desc: 'Led the Teknofest Combat UAV team, coordinated student technical initiatives and organized AI-focused workshops.',
-    desc_tr: 'Teknofest Savaş İHA takımına liderlik ettim, öğrenci teknik girişimlerini koordine ettim ve AI odaklı atölyeler düzenledim.',
+    desc: 'Led the KUAV team in the TEKNOFEST Fighter UAV Competition (2024, 2025), passing all design report stages; organized AI-focused workshops as KUAIRS Vice President.',
+    desc_tr: 'KUAV takımını TEKNOFEST Savaşan İHA Yarışması’nda (2024, 2025) yönettim, tüm tasarım raporu aşamalarını geçtik; KUAIRS Başkan Yardımcısı olarak AI odaklı atölyeler düzenledim.',
   },
 ];
 
@@ -92,22 +102,22 @@ export default function HomePage() {
     },
     {
       icon: TestTube2,
-      title: tr ? 'Test Otomasyonu & QA' : 'Test Automation & QA',
+      title: tr ? 'DevOps & Test Otomasyonu' : 'DevOps & Test Automation',
       desc: tr
-        ? 'Siemens ve Tegsoft’ta kurumsal yazılım için otomatik, fonksiyonel ve regresyon testleri; API testi ve CI/CD.'
-        : 'Automated, functional and regression testing for enterprise software at Siemens and Tegsoft; API testing and CI/CD.',
+        ? 'TEB’de DevOps Ar-Ge ve AIOps araştırması; Siemens ve Tegsoft’ta kurumsal yazılım için otomatik, fonksiyonel ve regresyon testleri.'
+        : 'DevOps R&D and AIOps research at TEB; automated, functional and regression testing for enterprise software at Siemens and Tegsoft.',
     },
     {
       icon: Layers,
-      title: tr ? 'Full-Stack & Mobil' : 'Full-Stack & Mobile',
+      title: tr ? 'Full-Stack & Oyun' : 'Full-Stack & Games',
       desc: tr
-        ? 'React / Next.js ile uçtan uca ürünler ve Google Play’de yayınlanmış bir Flutter oyunu.'
-        : 'End-to-end products with React / Next.js, and a Flutter game published on Google Play.',
+        ? 'React / Next.js ile uçtan uca ürünler, Unity/C# bulmaca oyunu ve Google Play’de yayınlanmış bir Flutter oyunu.'
+        : 'End-to-end products with React / Next.js, a Unity/C# puzzle game, and a Flutter game published on Google Play.',
     },
   ];
 
   const stats = [
-    { value: '2', label: tr ? 'Sektör Deneyimi' : 'Industry Roles' },
+    { value: '3', label: tr ? 'Sektör Deneyimi' : 'Industry Roles' },
     { value: '10+', label: tr ? 'Proje' : 'Projects Built' },
     { value: '2', label: tr ? 'Patent' : 'Patents' },
     { value: '3.', label: tr ? 'TÜBİTAK (Ulusal)' : 'TÜBİTAK (National)' },
@@ -135,14 +145,14 @@ export default function HomePage() {
                 <span className="text-gradient">Batuhan</span>.
                 <br />
                 <span className="text-muted-foreground font-semibold">
-                  {tr ? 'Backend ve uygulamalı AI geliştiriyorum.' : 'I build backends and applied AI.'}
+                  {tr ? 'Backend, DevOps ve uygulamalı AI.' : 'I build backends, DevOps tooling and applied AI.'}
                 </span>
               </h1>
 
               <p className="mt-6 max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed">
                 {tr
-                  ? 'Koç Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. FastAPI ve Azure Document Intelligence ile AI destekli bir belge işleme MVP’si, Java / Spring Boot mikroservisleri geliştirdim ve bir Flutter oyunu yayınladım. Siemens ve Tegsoft’ta test mühendisliği deneyimim var; junior AI mühendisliği ve backend fırsatları arıyorum.'
-                  : 'Computer Engineering student at Koç University. I’ve built an AI-assisted document-processing MVP with FastAPI and Azure Document Intelligence, Java / Spring Boot microservices, and a published Flutter game — with test-engineering experience at Siemens and Tegsoft. Looking for junior AI engineering and backend roles.'}
+                  ? 'Koç Üniversitesi Bilgisayar Mühendisliği öğrencisiyim ve TEB’de part-time DevOps Ar-Ge mühendisi olarak çalışıyorum. Java / Spring Boot mikroservisleri, FastAPI ile AI destekli bir belge işleme MVP’si ve Unity ile bir bulmaca oyunu geliştirdim, bir Flutter oyunu yayınladım. Öncesinde Siemens ve Tegsoft’ta test mühendisliği yaptım.'
+                  : 'Computer Engineering student at Koç University, working part-time as a DevOps R&D engineer at TEB. I’ve built Java / Spring Boot microservices, an AI-assisted document-processing MVP with FastAPI, a Unity puzzle game, and a Flutter game published on Google Play — after test-engineering roles at Siemens and Tegsoft.'}
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">

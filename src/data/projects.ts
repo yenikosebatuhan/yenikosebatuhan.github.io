@@ -8,7 +8,8 @@ export type Domain =
   | 'systems'
   | 'ai'
   | 'uav'
-  | 'innovation';
+  | 'innovation'
+  | 'game';
 
 export interface ProjectItem {
   slug: string;
@@ -76,6 +77,25 @@ export const projects: ProjectItem[] = [
     monogram: 'AI',
   },
   {
+    slug: 'blast',
+    title: 'Blast — Unity Puzzle Game',
+    title_tr: 'Blast — Unity Bulmaca Oyunu',
+    period: 'Oct 2026',
+    domains: ['game'],
+    stack: ['Unity', 'C#', 'DOTween', 'NUnit'],
+    summary:
+      'A 10-level blast puzzle game built for a game studio’s case study, with rules in a Unity-free C# model covered by 63 unit tests.',
+    summary_tr:
+      'Bir oyun stüdyosunun vaka çalışması için geliştirilen 10 seviyeli blast bulmaca oyunu; kurallar 63 birim testle kaplı, Unity’den bağımsız bir C# modelinde.',
+    content:
+      'A portrait 9:16 blast puzzle game with 10 levels, rockets, TNT, combos, chain reactions and multi-cell obstacles, built in Unity 6 with C#.\n\nThe game rules live in a separate, Unity-free C# assembly, so they can be unit-tested on their own (63 EditMode tests). The view does not decide anything: it replays a timeline of events produced by the model, which keeps explosions, falls and refills in sync. Object pooling keeps the game free of allocation spikes, and an editor tool generates the scenes and prefabs from code. The source is private because it uses the studio’s case-study assets; I am happy to walk through it in an interview.',
+    content_tr:
+      'Unity 6 ve C# ile geliştirilen, dikey 9:16, 10 seviyeli bir blast bulmaca oyunu: roketler, TNT, kombolar, zincirleme patlamalar ve çok hücreli engeller.\n\nOyun kuralları Unity’den bağımsız ayrı bir C# assembly’sinde durur, bu sayede tek başına birim testleriyle (63 EditMode testi) doğrulanır. Görünüm katmanı karar vermez: modelin ürettiği olay zaman çizelgesini oynatır; böylece patlama, düşme ve dolma adımları senkron kalır. Object pooling ile bellek ayırma sıçramaları önlenir; bir editör aracı sahneleri ve prefab’ları koddan üretir. Kaynak kod, stüdyonun vaka çalışması varlıklarını içerdiği için gizli; mülakatta anlatabilirim.',
+    weight: 97,
+    featured: true,
+    monogram: 'BL',
+  },
+  {
     slug: 'vivideo-automations',
     title: 'Vivideo Automations — Workflow Case Study',
     title_tr: 'Vivideo Automations — İş Akışı Vaka Çalışması',
@@ -91,7 +111,6 @@ export const projects: ProjectItem[] = [
     content_tr:
       'Bir video üretim ürünü için Otomasyonlar sayfası: bir hattı bir kez kurun (tetikleyici → üretim adımları → hedefler → zamanlama) ve kendi kendine çalışmasını, hata vermesini, atlamasını ve kredi harcamasını izleyin. Gerçekte hiçbir şey üretilmez ya da yayınlanmaz — ama durum, doğrulama, plan limitleri, kredi defteri, yürütme durum makinesi ve çalıştırma geçmişi gerçekten çalışır.\n\nÖne çıkanlar: düz İngilizce açıklamaları yapılandırılmış bir iş akışına çeviren kural tabanlı planlayıcı, "geçen haftayı prova et" kuru çalıştırması, çalıştırmaları küçülten bütçe limitleri, çalışma sırasında temiz iptal, kısmi ücretlendirmeyle gerçekçi hata yönetimi ve Vitest ile birim testleri.',
     weight: 95,
-    featured: true,
     repo: 'https://github.com/yenikosebatuhan/vivideo-automations',
     demo: 'https://vivideo-automations.vercel.app',
     monogram: 'VA',
@@ -120,7 +139,7 @@ export const projects: ProjectItem[] = [
     title: 'TOWERS — Published Strategy Game',
     title_tr: 'TOWERS — Yayınlanmış Strateji Oyunu',
     period: '2025 – 2026',
-    domains: ['mobile'],
+    domains: ['mobile', 'game'],
     stack: ['Flutter', 'Dart', 'Game AI'],
     summary:
       'An independently published cross-platform strategy game with a custom 8×8 engine, tower-stacking mechanics and AI-based move selection.',
@@ -140,7 +159,7 @@ export const projects: ProjectItem[] = [
     title: 'Dungeon KUrawler — JavaFX Game (Team)',
     title_tr: 'Dungeon KUrawler — JavaFX Oyunu (Takım)',
     period: '2025',
-    domains: ['systems'],
+    domains: ['systems', 'game'],
     stack: ['Java', 'JavaFX', 'MVC', 'JUnit 5'],
     summary:
       'A team-built JavaFX dungeon crawler with a layered MVC architecture, an Action–Effect pipeline, procedural maps and a visual level editor.',
@@ -181,13 +200,13 @@ export const projects: ProjectItem[] = [
     domains: ['uav', 'ai'],
     stack: ['PX4', 'MAVROS', 'ROS', 'Gazebo', 'Computer Vision'],
     summary:
-      'As team captain, led multi-UAV autonomy for the Teknofest Combat UAV competition — flight control, coordination and vision-based target detection.',
+      'As team captain, led KUAV in the TEKNOFEST Fighter UAV Competition (2024, 2025); the team passed all design report stages.',
     summary_tr:
-      'Takım kaptanı olarak, Teknofest Savaş İHA yarışması için çoklu-İHA otonomisine liderlik ettim — uçuş kontrolü, koordinasyon ve görme tabanlı hedef tespiti.',
+      'Takım kaptanı olarak KUAV’ı TEKNOFEST Savaşan İHA Yarışması’nda (2024, 2025) yönettim; tüm tasarım raporu aşamalarını geçtik.',
     content:
-      'As team captain of KUAV, I led autonomy development for the Teknofest Combat UAV competition. The work spanned PX4/MAVROS flight control, ROS-based coordination between vehicles, and computer-vision target detection and tracking. We validated behaviour in Gazebo simulation before real-world flight testing, and I coordinated the sub-teams and external collaborations that made the build happen.',
+      'As team captain of KUAV, I led the team in the TEKNOFEST Fighter UAV Competition in 2024 and 2025, and the team passed all design report stages. The work covered PX4/MAVROS flight control, ROS-based coordination and computer-vision target detection, tested in Gazebo simulation. Without a sponsor we could not finish the aircraft for the flight stage — a good lesson in scoping a hardware project to its budget.',
     content_tr:
-      'KUAV takım kaptanı olarak, Teknofest Savaş İHA yarışması için otonomi geliştirmesine liderlik ettim. Çalışma PX4/MAVROS uçuş kontrolü, araçlar arası ROS tabanlı koordinasyon ve bilgisayarlı görme hedef tespiti/takibini kapsıyordu. Davranışı gerçek uçuş testlerinden önce Gazebo simülasyonunda doğruladık; yapımı mümkün kılan alt takımları ve dış işbirliklerini koordine ettim.',
+      'KUAV takım kaptanı olarak takımı 2024 ve 2025’te TEKNOFEST Savaşan İHA Yarışması’nda yönettim; tüm tasarım raporu aşamalarını geçtik. Çalışma PX4/MAVROS uçuş kontrolü, ROS tabanlı koordinasyon ve bilgisayarlı görme hedef tespitini kapsıyordu; Gazebo simülasyonunda test ettik. Sponsor bulamadığımız için uçağı uçuş aşamasına yetiştiremedik — donanım projesini bütçeye göre kapsamlamak konusunda iyi bir ders oldu.',
     weight: 60,
     monogram: 'UA',
   },
@@ -278,6 +297,7 @@ export const domainLabels: Record<Domain, { en: string; tr: string }> = {
   ai: { en: 'AI', tr: 'AI' },
   uav: { en: 'UAV', tr: 'İHA' },
   innovation: { en: 'Innovation', tr: 'İnovasyon' },
+  game: { en: 'Games', tr: 'Oyun' },
 };
 
 // Brand-consistent gradient per domain for the generated covers.
@@ -289,6 +309,7 @@ export const domainGradient: Record<Domain, string> = {
   ai: 'from-fuchsia-500 to-pink-600',
   uav: 'from-blue-500 to-indigo-700',
   innovation: 'from-amber-500 to-orange-600',
+  game: 'from-emerald-500 to-teal-600',
 };
 
 export function localizedTitle(p: ProjectItem, locale: string) {

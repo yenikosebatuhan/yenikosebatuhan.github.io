@@ -15,7 +15,7 @@ import {
   ProjectItem,
 } from '@/data/projects';
 
-const FILTERS: Domain[] = ['backend', 'web', 'mobile', 'systems', 'ai', 'uav', 'innovation'];
+const FILTERS: Domain[] = ['backend', 'ai', 'web', 'game', 'mobile', 'systems', 'uav', 'innovation'];
 
 export function ProjectsClient() {
   const pathname = usePathname();

@@ -3,8 +3,9 @@ import createMDX from "@next/mdx";
 
 // Detect GitHub Pages environment to set basePath/assetPrefix
 const isGitHubPages = process.env.GITHUB_PAGES === "true";
-const repoName = "huseyinbatuhanyenikose"; // update if repo changes
-const basePath = isGitHubPages ? `/${repoName}` : "";
+// Served from the user site (yenikosebatuhan.github.io), so no basePath is needed.
+const repoName = "";
+const basePath = isGitHubPages && repoName ? `/${repoName}` : "";
 
 const nextConfig: NextConfig = {
   // Configure MDX
@@ -15,7 +16,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   // Configure basePath/assetPrefix only for GitHub Pages project sites
   basePath: basePath || undefined,
-  assetPrefix: isGitHubPages ? `/${repoName}/` : undefined,
+  assetPrefix: basePath ? `${basePath}/` : undefined,
   // Exposed to the client so raw <img>/<a> to /public assets can be prefixed
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,

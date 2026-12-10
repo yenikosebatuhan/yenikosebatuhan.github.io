@@ -18,10 +18,22 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+import { VisitNotifier } from "@/components/VisitNotifier";
+
 export const metadata: Metadata = {
-  title: "Hüseyin Batuhan Yeniköse — Backend & Applied AI Engineer",
+  metadataBase: new URL("https://yenikosebatuhan.github.io"),
+  title: "Hüseyin Batuhan Yeniköse — Backend, DevOps & Applied AI",
   description:
-    "Computer Engineering student at Koç University building backend APIs and applied AI — FastAPI, Azure Document Intelligence, Java / Spring Boot microservices, and test automation.",
+    "Computer Engineering student at Koç University and part-time DevOps R&D engineer at TEB. Java / Spring Boot microservices, FastAPI, applied AI, Unity and Flutter games.",
+  openGraph: {
+    title: "Hüseyin Batuhan Yeniköse — Backend, DevOps & Applied AI",
+    description: "Portfolio: projects, experience and résumé.",
+    url: "https://yenikosebatuhan.github.io/",
+    siteName: "Batuhan Yeniköse",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
+    type: "website",
+  },
+  twitter: { card: "summary_large_image", images: ["/og.png"] },
 };
 
 export default function RootLayout({
@@ -34,6 +46,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased h-full bg-background text-foreground`}
       >
+        <VisitNotifier />
         <div className="min-h-screen flex flex-col">
           <header className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/70 backdrop-blur-xl">
             <div className="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">

@@ -2,7 +2,7 @@
 
 A bilingual (EN/TR) portfolio focused on backend software engineering — Java / Spring Boot
 microservices, distributed systems, and test automation — alongside full-stack, systems, and
-UAV work. Live at **https://yenikosebatuhan.github.io/huseyinbatuhanyenikose/**.
+UAV work. Live at **https://yenikosebatuhan.github.io/**.
 
 ## 🚀 Features
 
